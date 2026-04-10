@@ -1,0 +1,212 @@
+.navbar {
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #9B9D96;
+      position: absolute;
+      padding: 0;
+
+}
+
+.nav-icon {
+    font-size: 50px;
+    color: darkorange;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    left: 30px;
+    width: fit-content;
+    font-size: 25px;
+    color: white;
+    top: 30px;
+}
+.nav-item{
+transition: all;
+color: white;
+
+
+}
+.nav-item:hover{
+    color: white;
+    background-color: #FF5400;
+    border-radius: 50%;
+}
+
+#header {
+    height: 100dvh;
+    background: linear-gradient(rgba(12, 12, 12, 0.582)),
+        url(../images/img701.jpg);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    position: relative;
+}
+.header-content{
+    
+    color: white;
+    top: 40%;
+    left: 100px;
+}
+.header-content h1{
+    font-size: 50px;
+    font-weight: 800px;
+}
+.header-content p{
+    font-size: 50px;
+    font-weight: 600;
+}
+.header-btn{
+    background-color: #FF5400;
+    color: white;
+    font-size: 20px;
+}
+.header-btn:hover{
+    background-color: white;
+    color: black;
+}
+.header-icon {
+    right: 30px;
+    width: fit-content;
+    font-size: 25px;
+    color: white;
+    
+}
+
+.icon-1:hover {
+    color: #FF5400;
+}
+
+.icon-1 {
+    transition: all 0.5s;
+}
+
+.icon-2:hover {
+    color: #FF5400;
+}
+
+.icon-2 {
+    transition: all 0.5s;
+}
+
+/* start gameing section*/
+#trending {
+    background-color: #272727;
+    position: relative;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 450px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.games-cont1{
+    font-size: 30px;
+    color: #6D6D6D;
+    transition: all 1s;
+}
+
+.games-cont1:hover {
+    color: white;
+}
+
+.btn {
+    background-color: #FF5400;
+}
+
+
+/* end gameing section */
+
+
+.detail {
+    background-color: #272727;
+}
+
+
+/* start row */
+#rowing{
+    background: #101010;
+}
+.row-icon{
+    font-size: 50px;
+    /* top: 10px; */
+    color: #FF5400;
+
+}
+.col-content{
+    margin-top: 20px;
+    border-right:  3px solid #333;;
+}
+/* end row */
+
+/* start recomend */
+.arrow-icon{
+    font-size: 35px;
+}
+#reco{
+    background-color:#272727 ;
+}
+
+.card-reco {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 450px;
+}
+
+.card-reco:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* start footer */
+#f-footer{
+    background-color: #101010;
+}
+
+ .ul-color{
+    color: #9B9D96;
+ }
+
+ .content4{
+    font-size: 20px;
+    color: #6D6D6D;
+ }
+ .footer-icon{
+    transition: all;
+    color: #9B9D96;
+    font-size: 30px;
+    /* background-color: #9B9D96; */
+ }
+ .icon1:hover {
+    background-color: #3B5998;
+    color: white;
+}
+
+.icon2:hover {
+    background-color: #DD4B39;
+    color: white;
+}
+
+.icon3:hover {
+    background-color: #007BB5;
+    color: white;
+}
+
+.icon4:hover {
+    background-color: #00ACED;
+    color: white;
+}
+
+
+
+.text-truncate-multiline {
+  display: -webkit-box;
+  -webkit-line-clamp-:3; /* عدد السطور */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
